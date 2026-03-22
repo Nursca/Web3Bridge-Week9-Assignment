@@ -1,15 +1,6 @@
-import { http, createConfig } from 'wagmi'
-import { mainnet, sepolia, liskSepolia } from 'wagmi/chains'
-import { injected } from 'wagmi/connectors'
+import { mainnet, sepolia, liskSepolia } from '@reown/appkit/networks'
 
-export const config = createConfig({
-  chains: [mainnet, sepolia, liskSepolia],
-  connectors: [
-    injected(),
-  ],
-  transports: {
-    [mainnet.id]: http(),
-    [sepolia.id]: http(),
-    [liskSepolia.id]: http(),
-  },
-})
+// Get projectId at https://cloud.reown.com
+export const projectId = import.meta.env.VITE_REOWN_PROJECT_ID || "REOWN_PROJECT_ID_PLACEHOLDER"
+
+export const networks = [liskSepolia, sepolia, mainnet] as const
