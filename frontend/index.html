@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Token Faucet | Sovereign Vault</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#a7b6cc",
+              "secondary": "#b9c8de",
+              "on-secondary": "#233143",
+              "secondary-fixed-dim": "#b9c8de",
+              "tertiary-fixed": "#f0dbff",
+              "primary-container": "#8083ff",
+              "surface": "#0b1326",
+              "on-secondary-fixed": "#0d1c2d",
+              "tertiary-fixed-dim": "#ddb7ff",
+              "on-tertiary-fixed": "#2c0051",
+              "error": "#ffb4ab",
+              "background": "#0b1326",
+              "primary": "#c0c1ff",
+              "on-primary-fixed": "#07006c",
+              "primary-fixed-dim": "#c0c1ff",
+              "secondary-container": "#39485a",
+              "primary-fixed": "#e1e0ff",
+              "outline": "#908fa0",
+              "on-tertiary-container": "#400071",
+              "on-primary-container": "#0d0096",
+              "surface-container-highest": "#2d3449",
+              "inverse-surface": "#dae2fd",
+              "on-primary": "#1000a9",
+              "surface-container-lowest": "#060e20",
+              "inverse-on-surface": "#283044",
+              "surface-dim": "#0b1326",
+              "on-primary-fixed-variant": "#2f2ebe",
+              "on-tertiary-fixed-variant": "#6900b3",
+              "outline-variant": "#464554",
+              "on-secondary-fixed-variant": "#39485a",
+              "secondary-fixed": "#d4e4fa",
+              "on-tertiary": "#490080",
+              "tertiary-container": "#b76dff",
+              "surface-tint": "#c0c1ff",
+              "surface-container": "#171f33",
+              "inverse-primary": "#494bd6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2d3449",
+              "surface-bright": "#31394d",
+              "on-error": "#690005",
+              "on-surface-variant": "#c7c4d7",
+              "surface-container-low": "#131b2e",
+              "surface-container-high": "#222a3d",
+              "on-surface": "#dae2fd",
+              "tertiary": "#ddb7ff",
+              "error-container": "#93000a",
+              "on-background": "#dae2fd"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+    <style>
+      body { font-family: 'Inter', sans-serif; background-color: #0b1326; color: #dae2fd; }
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+      .glass-panel { backdrop-filter: blur(24px); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
